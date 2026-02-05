@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toggle">
+  <label>
+    🌙 Dark Mode
+    <input type="checkbox" id="darkToggle">
+  </label>
+</div>
+
+<div class="container">
+  <h2>Password Strength Checker</h2>
+
+  <div class="input-box">
+    <input type="password" id="password" placeholder="Enter password">
+    <span id="toggleEye">👁</span>
+  </div>
+
+  <div class="strength-bar">
+    <div id="strength"></div>
+  </div>
+
+  <p id="message"></p>
+  <p id="crackTime"></p>
+
+  <ul class="rules">
+    <li id="length">✔ At least 8 characters</li>
+    <li id="number">✔ Contains number</li>
+    <li id="special">✔ Contains special character</li>
+  </ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
